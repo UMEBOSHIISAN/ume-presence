@@ -16,7 +16,6 @@
   },
   "allowScripts": {
     "@swc/core@1.15.46": true,
-    "electron@39.8.10": true,
     "electron-winstaller@5.4.0": true,
     "esbuild@0.28.1": true,
     "fsevents@2.3.3": true
@@ -60,8 +59,8 @@
     "@vitejs/plugin-react-swc": "^4.2.2",
     "concurrently": "^9.2.1",
     "cross-env": "^10.1.0",
-    "electron": "^39.2.7",
-    "electron-builder": "^26.15.7",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
     "eslint": "^10.8.0",
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.5.3",
@@ -175,5 +174,10 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "zod": "^4.6.7"
+  },
+  "overrides": {
+    "tar": "^8.1.2",
+    "minimatch@^9.0.0": "^11.0.10",
+    "minimatch@^10.0.0": "^11.0.10"
   }
 }

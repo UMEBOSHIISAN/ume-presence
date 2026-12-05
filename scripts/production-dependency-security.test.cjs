@@ -10,7 +10,8 @@ const lock = JSON.parse(fs.readFileSync(lockPath, "utf8"));
 
 const requirements = {
   "fast-uri": { floor: "3.1.4", major: 3 },
-  hono: { floor: "4.12.33", major: 4 },
+  hono: { floor: "4.13.15", major: 4 },
+  "@hono/node-server": { floor: "2.1.5", major: 2 },
   zod: { floor: "4.6.7", major: 4 },
 };
 
@@ -152,8 +153,12 @@ test("production fast-uri entries are stable 3.x releases above 3.1.4", () => {
   assertLeavesAboveFloor(lock.packages, "fast-uri", requirements["fast-uri"]);
 });
 
-test("production hono entries are stable 4.x releases above 4.12.33", () => {
+test("production hono entries are stable 4.x releases above 4.13.15", () => {
   assertLeavesAboveFloor(lock.packages, "hono", requirements.hono);
+});
+
+test("production @hono/node-server entries are stable 2.x releases above 2.1.5", () => {
+  assertLeavesAboveFloor(lock.packages, "@hono/node-server", requirements["@hono/node-server"]);
 });
 
 test("production zod entries are stable 4.x releases at or above 4.6.7", () => {
