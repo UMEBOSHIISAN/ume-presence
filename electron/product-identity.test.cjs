@@ -32,7 +32,11 @@ test("UME Presence is visible while Persona compatibility identifiers remain sta
     false,
     "electron-builder must derive the UME Presence.app bundle name from productName",
   );
-  assert.equal(packageJson.build.mac.extendInfo.CFBundleName, "Persona");
+  assert.equal(
+    Object.hasOwn(packageJson.build.mac.extendInfo, "CFBundleName"),
+    false,
+    "overriding CFBundleName makes Electron unable to find the helper apps",
+  );
   assert.equal(packageJson.build.mac.extendInfo.CFBundleDisplayName, "UME Presence");
   assert.match(indexHtml, /<title>UME Presence<\/title>/);
   assert.match(macListener, /io\.github\.umeboshiisan\.persona\.%@/);

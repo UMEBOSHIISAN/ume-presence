@@ -149,7 +149,6 @@
         "Contents/Resources/native/darwin/persona-audio-listener"
       ],
       "extendInfo": {
-        "CFBundleName": "Persona",
         "CFBundleDisplayName": "UME Presence",
         "NSAudioCaptureUsageDescription": "UME Presence listens to supported voice-app output levels to animate the visual presence. Audio is processed in memory and is never stored."
       },
